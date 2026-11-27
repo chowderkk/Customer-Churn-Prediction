@@ -1,0 +1,6 @@
+﻿venv/
+*.pyc
+__pycache__/
+data/raw/*
+models/*.pkl
+.ipynb_checkpoints/
